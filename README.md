@@ -1,15 +1,14 @@
 <h1 align="center">Hi 👋, I'm Jishan Pathan</h1>
-<h3 align="center">Frontend developer with Random Thoughts and Cup of Tea in Hand all the time 😉</h3>
+<h3 align="center">Software Engineer with Random Thoughts and Cup of Tea in Hand all the time 😉</h3>
 <div align="center">
   <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
 </div>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jishanpathan7&label=Profile%20views&color=0e75b6&style=flat" alt="jishanpathan7" /> </p>
 
-- 🔭 I’m currently working on [OmniGen AI SAAS Model](https://github.com/jishanpathan7/omnigenai-sass)
 
 - 🌱 I’m currently working in **Next js , React.js and Typescript**
 
-- 👨‍💻 All of my projects are available at [https://jishanpatel78.vercel.app/](https://jishanpatel78.vercel.app/)
+- 👨‍💻 All of my projects are available at [https://jishanpathan.site/](https://jishanpathan.site/)
 
 - 💬 Ask me about **Web Development** 
 
