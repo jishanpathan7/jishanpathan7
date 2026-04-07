@@ -25,7 +25,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <div id="badges">
-  <a href="https://www.linkedin.com/in/jishanpatel7/" target="blank">
+  <a href="https://www.linkedin.com/in/jishanpathan7/" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
   <a href="https://www.instagram.com/shaan4.real/?hl=en" target="blank">
@@ -33,9 +33,3 @@
   </a>
 </div>
 </br>
-</br>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jishanpathan7&show_icons=true&locale=en&layout=compact" alt="jishanpathan7" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jishanpathan7&show_icons=true&locale=en" alt="jishanpathan7" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jishanpathan7&" alt="jishanpathan7" /></p>
