@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Animated terminal: Jishan Pathan, Senior Software Engineer at Ontic, next to a steaming cup of chai" width="100%" />
-
-### I build fast, accessible frontends — and the realtime systems behind them.
+<img src="./assets/header.svg" alt="Jishan Pathan, Senior Software Engineer at Ontic in Pune. I build fast, accessible interfaces and the realtime systems behind them." width="100%" />
 
 <a href="https://jishanpathan.space/"><img src="https://img.shields.io/badge/jishanpathan.space-1c1410?style=for-the-badge&logo=googlechrome&logoColor=f0a85a" alt="Website" /></a>
 <a href="https://www.linkedin.com/in/jishanpathan7/"><img src="https://img.shields.io/badge/LinkedIn-1c1410?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2YwYTg1YSIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU1di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEyIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTJ6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn" /></a>
@@ -10,118 +8,79 @@
 
 </div>
 
----
+<br/>
 
-## ☕ Currently brewing
+## On the stove right now
 
-```yaml
-role:      Senior Software Engineer @ Ontic · Pune, IN
-building:  reusable components & APIs for an enterprise platform
-caring_about:
-  - design systems that stay accessible and consistent
-  - localization and frontend performance
-side_quests:
-  - Pulse AI      # realtime AI workspace, zero token loss on reconnect
-  - MotionSnip    # review & re-cut motion graphics that Claude builds in code
-  - Pace          # YouTube at your speed, no settings menu
-fuel:      chai (kadak, never decaf)
-```
-
-## 🍪 On the menu
+What I am building outside work. Click a card to open the repo.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### ⚡ [Pulse AI](https://github.com/jishanpathan7/pulse-ai)
-Realtime AI workspace with a custom WebSocket layer. On reconnect, the server replays tokens from a Redis buffer, so a stream never loses a token. A `requestAnimationFrame`-batched renderer holds 60fps at any model speed. Ships an embedded MCP server so coding agents can plug in.
-
-`React 19` `TypeScript` `Fastify` `Redis` `WebSockets` `Zustand`
-
-[Live demo →](https://pulse-ai-olive.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔗 [Linklane](https://github.com/jishanpathan7/Linklane)
-Link intelligence SaaS. A smart routing engine resolves A/B, geo, device and rotator variants on the server. Live click analytics stream over SSE, with bot filtering by user-agent fingerprint and click velocity. Campaigns, custom domains, payments and webhooks, end to end.
-
-`React` `FastAPI` `MongoDB` `Redis` `Stripe` `SSE`
-
-</td>
+<td width="50%"><a href="https://github.com/jishanpathan7/pulse-ai"><img src="./assets/card-pulse-ai.svg" alt="Pulse AI. Realtime AI workspace. Streams pick up where they left off after a dropped connection, and tokens render at 60fps. React 19, Fastify, Redis, WebSockets." width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/jishanpathan7/motionsnip-studio"><img src="./assets/card-motionsnip.svg" alt="MotionSnip Studio. Review, edit and cut again the motion graphics that Claude writes as code. Local player plus a Claude Code skill." width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🎬 [MotionSnip Studio](https://github.com/jishanpathan7/motionsnip-studio)
-Review, edit and re-cut motion graphics that Claude builds in code. A local player plus a Claude Code skill.
-
-`JavaScript` `Claude Code`
-
-[motionsnip.com →](https://motionsnip.com/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 [OmniGen AI](https://github.com/jishanpathan7/omnigenai-sass)
-AI SaaS for text, code, image, music and video generation. Streaming chat UI, a reusable dashboard layout, and Clerk + Stripe for auth and pro plans.
-
-`Next.js` `TypeScript` `Prisma` `Stripe` `OpenAI` `Replicate`
-
-</td>
+<td width="50%"><a href="https://github.com/jishanpathan7/pace"><img src="./assets/card-pace.svg" alt="Pace. Browser extension that picks a YouTube speed for you, by channel, category and language. TypeScript, WXT, Vitest." width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/jishanpathan7/tournament-app"><img src="./assets/card-playlane.svg" alt="Playlane. Tournament platform for any sport: registration, fair draws, schedules, live scores and public standings. Next.js, FastAPI, PostgreSQL." width="100%" /></a></td>
 </tr>
 </table>
 
-## 📜 Brew log
+<sub>Earlier work: <a href="https://github.com/jishanpathan7/Linklane">Linklane</a> (link routing and live click analytics) · <a href="https://github.com/jishanpathan7/omnigenai-sass">OmniGen AI</a> (text, image, music and video generation SaaS)</sub>
 
-```console
-$ git log --oneline --graph career
-* 2026.09  (HEAD -> ontic)  Senior Software Engineer @ Ontic, Pune
-|          enterprise component library, design systems, localization
-* 2024.08  Software Engineer II @ SurveyMonkey, Bengaluru
-|          ~25% more sign-ups from A/B-tested landing experiences
-|          server-driven frontend: 30+ page variants, no frontend deploys
-|          WCAG across every variant · Jest + RTL + Storybook as team standard
-* 2022.12  Frontend Engineer @ Unischolars, Mumbai
-|          SSR + dynamic routing: ~20% better Lighthouse scores
-|          inquiry flow with caching & persistence: ~25% more submissions
-* 2021.05  Frontend Developer @ Mile AI (Automatad), Bengaluru
-|          realtime ad-auction dashboards, thousands of events a day
-* 2021     B.E. @ Savitribai Phule Pune University
-```
+## Where I have worked
 
-## 🧰 Toolbox
+<img src="./assets/timeline.svg" alt="Career. 2021 Mile AI, Frontend Developer: live ad auction dashboards. 2022 Unischolars, Frontend Engineer: about 20% better Lighthouse scores. 2024 SurveyMonkey, Software Engineer II: about 25% more sign ups from A/B tested pages. 2026 Ontic, Senior Software Engineer: shared components and APIs for an enterprise platform." width="100%" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,redux,tailwind,html,css&perline=9" alt="Languages and frontend: TypeScript, JavaScript, Python, React, Next.js, Redux, Tailwind, HTML, CSS" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,graphql,fastapi,postgres,mongodb,redis,prisma,rails&perline=8" alt="Backend: Node.js, GraphQL, FastAPI, PostgreSQL, MongoDB, Redis, Prisma, Rails" /><br/>
-  <img src="https://skillicons.dev/icons?i=jest,vite,webpack,docker,git,githubactions,vercel,figma&perline=8" alt="Tools: Jest, Vite, Webpack, Docker, Git, GitHub Actions, Vercel, Figma" />
-</p>
+<details>
+<summary><b>More detail on each role</b></summary>
+<br/>
 
-<p align="center"><b>Also:</b> Zustand · React Testing Library · Storybook · A/B testing · RAG pipelines · MCP · agentic workflows · Claude &amp; OpenAI APIs</p>
+**Ontic** · Senior Software Engineer · Pune · Sept 2026 to now
+* Build and maintain shared frontend components and APIs used across the platform.
+* Turn design system requirements into accessible, consistent UI, with work on localization and performance.
 
-## 🫖 Things I care about
+**SurveyMonkey** · Software Engineer II · Bengaluru · Aug 2024 to Aug 2026
+* A/B tested landing pages that lifted sign ups by about 25%.
+* A server driven frontend with 30+ page variants that ship without a frontend deploy.
+* WCAG compliance across every variant: keyboard, screen reader and contrast.
+* Made Jest, React Testing Library and Storybook the team standard.
 
-- 🚀 **Core Web Vitals** — fast is a feature. I measure before I optimize.
-- 🧪 **Experimentation** — ship variants, read the data, keep what wins.
-- ♿ **Accessibility** — keyboard, screen reader and contrast are not extras.
-- 🧩 **Micro-frontends & design systems** — teams should ship without waiting on each other.
-- 🌊 **Realtime UX** — streams that recover, renders that never stutter.
+**Unischolars** · Frontend Engineer · Mumbai · Dec 2022 to July 2024
+* SSR and dynamic routing in Next.js: Lighthouse scores up by about 20%.
+* An inquiry flow with caching and saved state: about 25% more completed submissions.
+* Frontend pieces shipped as independent micro frontends.
 
-## 🥸 Random facts
+**Mile AI (Automatad)** · Frontend Developer · Bengaluru · May 2021 to Sept 2022
+* Dashboards for live ad auctions: bid analytics and floor prices, thousands of events a day.
 
-- My commits run on chai. The count of cups and commits is suspiciously close.
-- I'm into web design, and I love to cook (and eat) even more.
-- I want to live on Pandora. Until then, Pune will do.
-- I'm slightly addicted to LinkedIn. 😬
-- Yoda is my mentor: *"Do or do not. There is no try/catch."*
+</details>
 
----
+## Toolbox
+
+<img src="./assets/toolbox.svg" alt="Toolbox. Languages: TypeScript, JavaScript, Python. Frontend: React, Next.js, Redux, Zustand, Tailwind CSS, HTML, CSS. Backend and data: Node.js, Fastify, FastAPI, GraphQL, REST, PostgreSQL, MongoDB, Redis, Prisma. Realtime: WebSockets, Server Sent Events. Testing: Jest, React Testing Library, Vitest, Storybook. Build and ship: Vite, Webpack, Babel, Docker, GitHub Actions, Vercel, Railway. AI: Claude, OpenAI API, MCP, RAG pipelines, agent workflows. Practice: A/B testing, accessibility, Core Web Vitals, micro frontends, Figma." width="100%" />
+
+## How I like to work
+
+* **Measure first.** I check Core Web Vitals before and after a change, not only on launch day.
+* **Test the idea.** Ship two versions, read the numbers, keep the one that wins.
+* **Everyone can use it.** Keyboard, screen reader and contrast are part of done.
+* **Teams ship alone.** Shared components and clear contracts mean nobody waits on another team.
+* **Streams recover.** A realtime UI should survive a bad network without losing data.
+
+## Off the clock
+
+* Chai count and commit count are suspiciously close.
+* I love to cook, and I love to eat what I cook even more.
+* I would move to Pandora tomorrow. Pune is a good second choice.
+* Slightly addicted to LinkedIn. 😬
+* My mentor is Yoda: *"Do or do not. There is no try/catch."*
+
+<br/>
 
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=jishanpathan7&label=cups%20poured&color=9c5f2e&style=flat" alt="Profile views" />
 
-<sub>Brewed in Pune with TypeScript and too much chai ☕</sub>
+<sub>Made in Pune with TypeScript and a lot of chai ☕</sub>
 
 </div>
